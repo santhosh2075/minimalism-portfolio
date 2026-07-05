@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root{
+  --bg:#F5F2ED;
+  --surface:#FFFFFF;
+  --text:#161616;
+  --muted:#626262;
+
+  --primary:#541943;
+  --secondary:#21664D;
+
+  --border:#E4DDD3;
+
+  --shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,system-ui,sans-serif;
+}
